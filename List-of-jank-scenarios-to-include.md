@@ -1,3 +1,4 @@
+
 ## commit metadata
 ### Timestamps
 author and committer timestamps 
@@ -47,3 +48,8 @@ branch that isnt based on the same tree as the repo (git merge allow unrelated h
 "criss-cross merges" https://git-scm.com/docs/git-merge-base
 
     
+## Meta
+Other places to look to find examples of jank
+
+the perceval repo has some tests cases of things thhey have found during the years: https://github.com/chaoss/grimoirelab-perceval/blob/main/tests/test_git.py.
+The data directory has some testing repos to reproduce some of these cases: https://github.com/chaoss/grimoirelab-perceval/tree/main/tests/data/git 
