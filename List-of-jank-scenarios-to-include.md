@@ -1,5 +1,5 @@
-## commits
-
+## commit metadata
+### Timestamps
 author and committer timestamps 
 - wildly invalid offset
 - committer timestamp before author timestamp
@@ -12,13 +12,12 @@ Examples of corruption this repository demonstrates
 
 https://github.com/frrouting/frr i believe has a commit with an invalid timestamp
 
-
+### Authorship
 author and committer names/emails:
 - full name and email stored in email field
 - full name and email stored in name field
-
-multiple @ signs in committer email
-multiple @ signs in author email
+- multiple @ signs in committer email (example: augur)
+- multiple @ signs in author email (example: augur
 
 ## Size
 
