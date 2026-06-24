@@ -103,4 +103,6 @@ should be impossible in normal use
 ###  Author email with no @ sign
 
 
+## External jank
 
+repo taken down/unavailable for DMCA reasons, such as https://github.com/duty-machine/news
