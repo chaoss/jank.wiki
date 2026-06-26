@@ -106,4 +106,5 @@ should be impossible in normal use
 ## External jank
 
 repo taken down/unavailable for DMCA reasons, such as https://github.com/duty-machine/news
+
 repo disabled for TOS violation https://github.com/ebay/zeta
