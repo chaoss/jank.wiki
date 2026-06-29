@@ -78,6 +78,9 @@ the perceval repo has some tests cases of things thhey have found during the yea
 The data directory has some testing repos to reproduce some of these cases: https://github.com/chaoss/grimoirelab-perceval/tree/main/tests/data/git 
 
 
+## Diff parsing
+
+whitespace-only changes (both substantial and non substantial) for testing CollectOSS handling of it
 
 
 ## off the wall
