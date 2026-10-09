@@ -111,3 +111,11 @@ should be impossible in normal use
 repo taken down/unavailable for DMCA reasons, such as https://github.com/duty-machine/news
 
 repo disabled for TOS violation https://github.com/ebay/zeta
+
+
+
+## Repo adjacent jank
+
+Large repos with large PR comment bodies
+https://github.com/aveloxis/aveloxis/pull/224
+microsoft/winget-pkgs, NixOS/nixpkgs, Azure/azure-powershell, zephyrproject-rtos/zephyr, freeCodeCamp/freeCodeCamp
